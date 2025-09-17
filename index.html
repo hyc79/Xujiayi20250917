@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>xjy</title>
+    <style>
+        #secondCss3 {
+            color: green;
+            font-weight: 900;
+            font-size: 20px;
+        }
+    </style>
+    <link rel="stylesheet" href="demo3.css">
+    <script>
+        console.log("2-JS内嵌式引入");
+    </script>
+    <script src="demo01.js"></script>
+</head>
+
+<body>
+
+    <h1>我是何小室</h1>
+    <hr>
+    <h3>JS的三种引入方式</h3>
+    <input type="button" value="1-JS行内式引入" onclick="alert('1-JS行内式引入')" />
+    <a href="javascript:alert('1-JS行内式引入')">1-JS行内式引入</a>
+
+    <hr>
+    <h3>CSS的三种引入方式</h3>
+    <p style="color: red;font-size: 20px;">1-行内式引入</p>
+    <p id="secondCss3">2-内嵌式引入</p>
+    <p class="ThirdCss3">3-外链式引入CSS3</p>
+    <p style="color: green;">何运晨越来越好</p>
+    <a href="https://www.baidu.com">百度一下</a>
+    <img src="1.png" width="300px" alt="图片加载失败">
+    <br>
+    <audio src="12.mp3" controls></audio>
+    <br>
+    <video src="12.mp4" controls></video>
+</body>
+
+</html>
